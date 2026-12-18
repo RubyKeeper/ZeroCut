@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/org/zerocut">
+    <file alias="zerocut.svg">zerocut.svg</file>
+  </gresource>
+</gresources>

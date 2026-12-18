@@ -1,5 +1,7 @@
 /ZeroCut
 /bin/
 /lib/
+/src/resources.c
+/tests/test_cli
 *.o
 *.tar.gz
